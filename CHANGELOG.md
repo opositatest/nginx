@@ -1,5 +1,8 @@
 Changelog nginx with symfony >= 4.x
 
+* v2.9 (2026-12-17)
+	* update nginx to 1.31.11
+
 * v2.8 (2026-11-19)
 	* update nginx to 1.31.9
 
